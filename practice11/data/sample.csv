@@ -1,0 +1,29 @@
+inn;name;email
+1234567890;Иван Иванов;ivan@example.com
+# EXPECT OK
+123456789012;Анна Петрова;anna@example.com
+# EXPECT OK
+9876543210;Пётр Сидоров;petr@example.com
+# EXPECT OK
+12345678901;Короткий ИНН;short@example.com
+# EXPECT SKIP:10 или 12 цифр
+12345abc90;Буквы ИНН;letters@example.com
+# EXPECT SKIP:только цифры
+1234567890;Без собаки;no_at_sign
+# EXPECT SKIP:содержать @
+1234567890;Пустой email;@example.com
+# EXPECT SKIP:пустая левая часть
+1234567890;Дубль ИНН;ivan2@example.com
+# EXPECT SKIP:дубликат ИНН
+1234567890;Только два поля
+# EXPECT SKIP:ожидается 3 поля
+
+5555555555;После ошибки;after@example.com
+# EXPECT OK
+# Вариант 5
+0012345678;Ровно 30;aaaaaaaaaaaaaaaaaaaaaaaaaa@b.c
+# EXPECT OK
+001234567890;Больше 30;aaaaaaaaaaaaaaaaaaaaaaaaaaa@b.c
+# EXPECT SKIP:email длиннее 30
+001234567891;После ошибки;next@b.c
+# EXPECT OK

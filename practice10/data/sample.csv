@@ -1,0 +1,13 @@
+type;distanceKm;weightKg;orderAmount;expected
+STANDARD;12;4.5;12000;OK:cost=600
+STANDARD;5;1;4000;OK:cost=500
+STANDARD;12;25;12000;SKIP:unsupported request
+EXPRESS;5;1.2;4000;OK:cost=1040
+EXPRESS;20;5;10000;OK:cost=2100
+EXPRESS;12;15;10000;SKIP:unsupported request
+PICKUP;0;0;1500;OK:cost=0
+# Вариант 5
+LOCKER;0;2;0;OK:cost=30
+LOCKER;3;2;0;OK:cost=30
+LOCKER;4;2;0;OK:cost=40
+LOCKER;-1;2;0;SKIP:invalid distance

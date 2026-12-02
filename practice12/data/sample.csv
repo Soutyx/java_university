@@ -1,0 +1,15 @@
+id;manager;region;amount;expected
+S1;Ivanov;Moscow;150000;OK:ABOVE
+S2;Petrova;SPb;92000;OK:ABOVE
+S3;Ivanov;Moscow;240000;OK:ABOVE
+S4;Lee;Kazan;45000;OK:BELOW
+S5;Petrova;SPb;180000;OK:ABOVE
+S6;Ivanov;Kazan;75000;OK:ABOVE
+S7;Lee;Moscow;310000;OK:ABOVE
+S8;Petrova;Kazan;60000;OK:ABOVE
+# Вариант 5. Равные суммы и две стороны границы 50000
+T9;Aaron;Moscow;150000;OK:ABOVE
+A1;Zorin;SPb;150000;OK:ABOVE
+T2;Lee;Kazan;50000;OK:ABOVE
+T3;Ivanov;Kazan;49999;OK:BELOW
+# TOP S7,S3,S5,T9,S1,A1,S2,S6,S8,T2
