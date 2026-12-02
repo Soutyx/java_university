@@ -1,0 +1,14 @@
+case;salary;kpi;rating;years;expected
+below KPI threshold;1000;79.99;5;4;50
+exact KPI threshold;1000;80;5;4;100
+above KPI threshold;1000;80.01;5;4;100
+exact senior boundary;1000;80;5;5;130
+senior and below KPI;1000;79.99;5;5;65
+minimum rating;1000;80;1;0;20
+zero salary;0;80;5;5;0
+negative salary;-1;80;5;5;INVALID
+negative KPI;1000;-1;5;5;INVALID
+negative years;1000;80;5;-1;INVALID
+negative rating;1000;80;-1;5;INVALID
+rating too high;1000;80;6;5;INVALID
+nonfinite KPI;1000;NaN;5;1;INVALID

@@ -1,0 +1,12 @@
+case;type;recipient;message;expected
+email 29;EMAIL;abcdefghijklmnopqrstuvwxy@b.c;Hello;true
+email 30;EMAIL;abcdefghijklmnopqrstuvwxyz@b.c;Hello;true
+email 31;EMAIL;abcdefghijklmnopqrstuvwxyza@b.c;Hello;false
+email malformed;EMAIL;a@@b.c;Hello;false
+sms;SMS;+79991234567;Hello;true
+sms short;SMS;+123;Hello;false
+internal;INTERNAL;team_1;Hello;true
+push token minimum;PUSH;abcdefghijklmnop;Hello;true
+push token too short;PUSH;abcdefghijklmno;Hello;false
+empty message;INTERNAL;team_1;;ERROR
+empty recipient;EMAIL;;Hello;ERROR
